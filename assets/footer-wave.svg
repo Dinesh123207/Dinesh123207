@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="ftrBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087f9b"/>
+      <stop offset="50%" stop-color="#0c2642"/>
+      <stop offset="100%" stop-color="#070d18"/>
+    </linearGradient>
+    <linearGradient id="ftrW1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="ftrClip">
+      <rect x="0" y="0" width="1200" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ftrClip)">
+    <rect x="0" y="0" width="1200" height="110" fill="url(#ftrBg)"/>
+    <path fill="url(#ftrW1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,36 C240,6 480,68 720,34 C940,4 1080,58 1200,32 L1200,110 L0,110 Z;
+                M0,26 C260,64 500,8 740,42 C960,68 1090,14 1200,36 L1200,110 L0,110 Z;
+                M0,36 C240,6 480,68 720,34 C940,4 1080,58 1200,32 L1200,110 L0,110 Z"/>
+    </path>
+    <text x="600" y="72" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="13" letter-spacing="1">Dinesh Kumar  ·  Noida, India  ·  github.com/Dinesh123207</text>
+  </g>
+</svg>
