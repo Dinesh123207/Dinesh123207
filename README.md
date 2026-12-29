@@ -130,7 +130,7 @@ tools_daily: [SIEM, Kaspersky EDR, Binary Flux, InDefend DLP, AWS IAM, PowerShel
 
 ## ⚡ Live Recent Activity
 
-> Automatically refreshed daily via GitHub Actions (`.github/workflows/update-profile.yml`) — last sync: **<!-- UPDATED:START -->2026-12-29 03:51 UTC<!-- UPDATED:END -->**
+> Automatically refreshed daily via GitHub Actions (`.github/workflows/update-profile.yml`) — last sync: **<!-- UPDATED:START -->2026-12-29 03:53 UTC<!-- UPDATED:END -->**
 
 <!-- RECENT:START -->
 | Repository | Description | Language | Updated |
@@ -138,9 +138,9 @@ tools_daily: [SIEM, Kaspersky EDR, Binary Flux, InDefend DLP, AWS IAM, PowerShel
 | [**DIGITAL_FORENSIC_SUITE_DK.**](https://github.com/Dinesh123207/DIGITAL_FORENSIC_SUITE_DK.) | DIGITAL_FORENSIC_SUITE | `Python` | `2026-12-29` |
 | [**IIT_ROORKEE_TINKER_QUEST**](https://github.com/Dinesh123207/IIT_ROORKEE_TINKER_QUEST) | IIT Roorkee Tinker Quest hackathon project submission. | `JavaScript` | `2026-12-29` |
 | [**Safeflow-Sentinel**](https://github.com/Dinesh123207/Safeflow-Sentinel) | Dual-device C++ embedded firmware for supervisor and worker safety nodes. | `C++` | `2026-12-29` |
-| [**Sign-Language-Identifier**](https://github.com/Dinesh123207/Sign-Language-Identifier) | Real-time hand sign language recognition script in Python. | `Python` | `2026-12-29` |
 | [**Invisible-Cloak**](https://github.com/Dinesh123207/Invisible-Cloak) | OpenCV invisibility cloak color-segmentation effect in Python. | `Python` | `2026-12-29` |
-| [**Dehazing-Algorithm**](https://github.com/Dinesh123207/Dehazing-Algorithm) | Real-time camera dehazing pipeline in Python with YOLO weights and audio direction cues. | `Python` | `2026-12-29` |
+| [**Sign-Language-Identifier**](https://github.com/Dinesh123207/Sign-Language-Identifier) | Real-time hand sign language recognition script in Python. | `Python` | `2026-12-29` |
+| [**Wordpress**](https://github.com/Dinesh123207/Wordpress) | Custom WordPress theme files and assets. | `CSS` | `2026-12-29` |
 <!-- RECENT:END -->
 
 ---
