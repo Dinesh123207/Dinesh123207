@@ -24,7 +24,7 @@ Cybersecurity Analyst at **Wonder Home Finance**, working on SOC operations and 
 - **[AirSafe Enterprise (v3.0)](https://github.com/Dinesh123207/airsafe-enterprise)** — Full-stack hospital air-quality monitoring, physics-informed ML/ONNX (LSTM, 1D-CNN, Autoencoder), ESP32 emulator, and interactive Three.js 3D Digital Twin with cutaway interiors, HVAC ducts, Bernoulli airflow & Thermal IR PCB *(synthetic/simulated data)*.
 - **[AirSafe Device Software](https://github.com/Dinesh123207/airsafe_device_software)** — Embedded firmware, application backend, and frontend tools for the AirSafe air-quality hardware node.
 - **[Voltarax Web Platform](https://github.com/Dinesh123207/voltarax_website_2_nov)** — Full-stack energy/hardware telemetry web platform (Next.js, Express, Firebase, Python AI engine, NodeMCU/Raspberry Pi).
-- **[HVAC Threat Detection & Control](https://github.com/Dinesh123207/final-code-hvac)** — Multi-service HVAC platform with Express backend, admin dashboard, demo app, and ML threat-detection notebook.
+- **[CRPF IT Log Analyzer & Threat Detection](https://github.com/Dinesh123207/final-code-hvac)** — Express backend with Ganache/Truffle blockchain & Moralis IPFS storage, Next.js admin portal, and ML threat-detection model *(legacy repo name: `final-code-hvac`)*.
 
 ### Cybersecurity & Systems
 - **[Parallel AV Pipeline (Offline)](https://github.com/Dinesh123207/Parallel-AV-Pipeline-offline)** — Offline antivirus pipeline desktop app built with Tauri, React, TypeScript, and Vite.
