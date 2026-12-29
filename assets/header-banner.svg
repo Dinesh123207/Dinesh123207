@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Dinesh Kumar — Cybersecurity Analyst, SOC Operations, AI/IoT and Digital Twins">
+  <defs>
+    <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d18"/>
+      <stop offset="48%" stop-color="#0c2642"/>
+      <stop offset="100%" stop-color="#087f9b"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1220" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0f2940" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="84%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="230" fill="url(#hdrBg)"/>
+    <rect x="0" y="0" width="1200" height="230" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="230" fill="url(#glowL)"/>
+    <rect x="0" y="0" width="1200" height="230" fill="url(#glowR)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#topBar)"/>
+
+    <!-- Subtle decorative circuit lines -->
+    <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+      <path d="M 56 54 H 148 L 172 78 H 224"/>
+      <path d="M 960 66 H 1030 L 1054 42 H 1144"/>
+      <circle cx="56" cy="54" r="3.5" fill="#38bdf8" fill-opacity="0.6"/>
+      <circle cx="224" cy="78" r="3.5" fill="#10b981" fill-opacity="0.7"/>
+      <circle cx="960" cy="66" r="3.5" fill="#10b981" fill-opacity="0.7"/>
+      <circle cx="1144" cy="42" r="3.5" fill="#38bdf8" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Animated subtle layered waves -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,168 C220,210 420,130 640,172 C860,214 1040,138 1200,168 L1200,230 L0,230 Z;
+                M0,176 C240,132 440,214 660,166 C880,126 1050,206 1200,174 L1200,230 L0,230 Z;
+                M0,168 C220,210 420,130 640,172 C860,214 1040,138 1200,168 L1200,230 L0,230 Z"/>
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,190 C280,158 500,220 760,188 C980,162 1100,204 1200,188 L1200,230 L0,230 Z;
+                M0,186 C260,218 520,154 780,190 C990,216 1110,164 1200,190 L1200,230 L0,230 Z;
+                M0,190 C280,158 500,220 760,188 C980,162 1100,204 1200,188 L1200,230 L0,230 Z"/>
+    </path>
+
+    <!-- Status pill -->
+    <rect x="478" y="34" width="244" height="24" rx="12" fill="#0b1220" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="496" cy="46" r="4" fill="#10b981"/>
+    <text x="510" y="50" fill="#bae6fd" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="11" font-weight="600" letter-spacing="0.8">ONLINE · WONDER HOME FINANCE</text>
+
+    <!-- Main heading -->
+    <text x="600" y="114" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-0.5">Dinesh Kumar</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="149" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4">Cybersecurity Analyst  ·  SOC Operations  ·  AI / IoT  &amp;  Digital Twins</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="228.5" rx="16" fill="none" stroke="#1f3a52" stroke-width="1.5"/>
+  </g>
+</svg>
