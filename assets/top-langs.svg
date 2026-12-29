@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="222" viewBox="0 0 486 222" role="img" aria-label="Top Languages by Repository Count">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111b2e"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="24" y="62" width="438" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="486" height="222" rx="14" fill="url(#bg2)" stroke="#1f2d45" stroke-width="1.5"/>
+  <text x="24" y="40" fill="#f1f5f9" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="15" font-weight="700">Primary Languages (Original Public Repos)</text>
+  <rect x="24" y="62" width="438" height="12" rx="6" fill="#1e293b"/>
+  <g clip-path="url(#barClip)">
+    <rect x="24.0" y="62" width="115.9" height="12" fill="#3572A5"/><rect x="139.9" y="62" width="90.2" height="12" fill="#F1E05A"/><rect x="230.1" y="62" width="90.2" height="12" fill="#DA5B0B"/><rect x="320.3" y="62" width="38.6" height="12" fill="#F34B7D"/><rect x="358.9" y="62" width="38.6" height="12" fill="#E34C26"/><rect x="397.6" y="62" width="25.8" height="12" fill="#563D7C"/><rect x="423.4" y="62" width="38.6" height="12" fill="#64748b"/>
+  </g>
+  <circle cx="30" cy="100" r="5" fill="#3572A5"/><text x="42" y="104" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">Python</text><text x="232" y="104" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">9 (26%)</text><circle cx="254" cy="100" r="5" fill="#F1E05A"/><text x="266" y="104" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">JavaScript</text><text x="456" y="104" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">7 (21%)</text><circle cx="30" cy="134" r="5" fill="#DA5B0B"/><text x="42" y="138" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">Jupyter Notebook</text><text x="232" y="138" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">7 (21%)</text><circle cx="254" cy="134" r="5" fill="#F34B7D"/><text x="266" y="138" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">C++</text><text x="456" y="138" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">3 (9%)</text><circle cx="30" cy="168" r="5" fill="#E34C26"/><text x="42" y="172" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">HTML</text><text x="232" y="172" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">3 (9%)</text><circle cx="254" cy="168" r="5" fill="#563D7C"/><text x="266" y="172" fill="#e2e8f0" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="12" font-weight="600">CSS</text><text x="456" y="172" text-anchor="end" fill="#94a3b8" font-family="Consolas,Fira Code,monospace" font-size="11">2 (6%)</text>
+  <text x="24" y="208" fill="#64748b" font-family="Consolas,Fira Code,monospace" font-size="9.5">Source: GitHub REST API · 34 labeled public repos</text>
+</svg>
