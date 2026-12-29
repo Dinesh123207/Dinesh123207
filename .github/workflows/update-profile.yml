@@ -13,11 +13,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
 jobs:
   refresh-profile:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -33,4 +39,5 @@ jobs:
           git add README.md assets/live-stats.svg assets/top-langs.svg
           git diff --cached --quiet && echo "No changes to commit" && exit 0
           git commit -m "chore: refresh live GitHub stats & recent activity [skip ci]"
-          git push
+          git pull --rebase --autostash origin main
+          git push origin main
