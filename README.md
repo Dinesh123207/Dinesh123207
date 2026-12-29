@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:0f3460,100:0891b2&height=190&section=header&text=Dinesh%20Kumar&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Analyst%20%C2%B7%20SOC%20Operations%20%C2%B7%20AI%2FIoT%20%26%20Digital%20Twins&descSize=16&descAlignY=62&descColor=bae6fd" width="100%" alt="Dinesh Kumar Header Banner" />
+<img src="./assets/header-banner.svg" width="100%" alt="Dinesh Kumar Header Banner" />
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://github.com/Dinesh123207">
@@ -223,4 +223,4 @@ tools_daily: [SIEM, Kaspersky EDR, Binary Flux, InDefend DLP, AWS IAM, PowerShel
 ---
 
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:0f3460,100:0b1220&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
